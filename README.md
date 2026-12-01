@@ -1,5 +1,5 @@
 # Patchwork
-The implementation of preprint [Patchwork: A Polyhedral Implicit Representation for Highly Detailed 3D Shapes](./preprint/preprint.pdf). More visual results are available at our [project page](https://ankbzpx.github.io/patchwork-page/).
+The implementation of preprint [Patchwork: A Polyhedral Implicit Representation for Highly Detailed 3D Shapes](https://arxiv.org/abs/2605.16266). More visual results are available at our [project page](https://ankbzpx.github.io/patchwork-page/).
 
 <img src="./teaser/teaser.jpg" width="100%" />
 
@@ -66,4 +66,17 @@ python extract.py --model_name shapenet/watercraft/d04816fe3c531b66f647317afa6ff
 ### Visualize Wukong teaser via Ray marching
 ```
 python raymarching.py
+```
+
+## Citation
+```
+@misc{zheng2026patchworkpolyhedralimplicitrepresentation,
+      title={Patchwork: A Polyhedral Implicit Representation for Highly Detailed 3D Shapes}, 
+      author={Ruichen Zheng and Biao Zhang and Michael Birsak and Mikhail Skopenkov and Peter Wonka},
+      year={2026},
+      eprint={2605.16266},
+      archivePrefix={arXiv},
+      primaryClass={cs.GR},
+      url={https://arxiv.org/abs/2605.16266}, 
+}
 ```
